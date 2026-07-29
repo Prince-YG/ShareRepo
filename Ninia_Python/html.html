@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mathquill/0.10.1/mathquill.min.css">
+</head>
+<body>
+    <div class="main-layout">
+
+   
+        <div class="graph">
+          <canvas id="canvas-graph"> </canvas>
+          </div>
+        
+
+    </div>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script> 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathquill/0.10.1/mathquill.min.js"></script> 
+
+<script type="module">
+  import { ComputeEngine } from "https://esm.run/@cortex-js/compute-engine";
+  window.ComputeEngine = ComputeEngine;
+</script>
+
+<script src="https://unpkg.com/mathjs@15.2.0/lib/browser/math.js"></script> 
+
+<script type="module">
+  await import(`./graph-engine.js?v=${Date.now()}`);
+</script>
+<script src="site.js"></script>
+
+</body>
+</html>
